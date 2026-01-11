@@ -15,6 +15,10 @@ GeofenceAPI adalah aplikasi Node.js + Express yang menyediakan:
 - Keamanan API key (opsional tapi direkomendasikan untuk public)
 - Tile proxy OSM: `GET /tiles/:z/:x/:y.png` agar peta tidak “biru” saat tile domain diblokir jaringan/adblock
 
+## Dokumentasi arsitektur
+
+Lihat penjelasan komponen, alur request, dan keputusan desain di `docs/ARCHITECTURE.md`.
+
 ## Kebutuhan
 
 - Node.js (disarankan LTS)
